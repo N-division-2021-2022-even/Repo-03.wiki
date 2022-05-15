@@ -75,6 +75,15 @@ Design an automatic vending machine which is able to vend nuts and bolts collect
 Design an automatic vending machine which is able to vend nuts and bolts collectively called as fasteners and wish to display number of components dispensed. It should be portable and start functioning on pressing a button or inserting coin/token. It should weigh less and the items should be packed loosely. There are various types and sizes of nuts and bolts which are generally used and range from 3mm to 12mm in diameter and the length of bolt ranges upto 50mm, weight each bolt varies from 0.04 kg to 0.07 kg and each nut is approx. 0.013kg. The cuboidal machine should weigh approx. 2kg, the front panel should be transparent with dimensions which should not exceed 1.5ftx1.5ftx2ft and it should vend 2 types of each fastener and store 25 components of each type in 4 compartments. The product should be designed in two months and the cost of production should not exceed Rs. 3000.
 
 
+## 1.5 Establish Functions
+***
+          Table 5: Identified Functions
+|Sl.no |Functions|
+|------|---------|
+|1|Vend the nuts and boults|
+|2|Display the no of components dispensed|
+|3|Storage mechanism|
+
 
 
 
