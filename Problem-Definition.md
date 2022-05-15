@@ -17,12 +17,15 @@
 |13|Do you want the front panel to be transparent?|Yes| Objective|
 |14|What should be the shape of the vending machine?|Cuboid| Constraint| 
 |15|What would you like to display after vending?|No. of components dispensed | Function|
-|16|What would be the weight of the entire setup?|Approx. 2kg| Objective|`
+|16|What would be the weight of the entire setup?|Approx. 2kg|  Constraint| 
 |17|What is the range of sizes of nuts and bolts?|The size of the fasteners which are generally used ranges from 3mm to 12mm in diameter and the length of bolt ranges upto 50mm| Constraint| 
 |18|What is the weight of each nut and bolt?|For bolts-0.04-0.07 kg and nuts-approx 0.013 kg| Constraint| 
 |19|Is there any storage mechanism?|Yes| Function|
 ## 1.2 Basic Survey and Requirements
-            Table 3: Objectives identified
+
+***
+
+                          Table 2: Observation from a literature survey
 |Sl.no |Observations from survey |Basic Requirements|
 |------|-------------------------|------------------|
 |1|Size of the vending machine|1.5ftx1.5ftx2ft|
@@ -31,9 +34,19 @@
 |4|Cost| Rs. 3,000||
 |5|weight of the machine| Approx.2kg| 
 
+***
+
+
 ## Identifying clients objectives
-Step 1: Prepare a list of design objectives
+_Step 1: Prepare a list of design objectives_
             Table 3: Objectives identified
+|Sl.no |Objectives|
+|------|----------|
+|1|Machine should be portable|
+|2|Items should be packed loose|
+|3|On pressing or inserting token machine should start functioning|
+|4|Machine should weigh less|
+|5|Front panel of the machine should be transparent|
 
 
 
