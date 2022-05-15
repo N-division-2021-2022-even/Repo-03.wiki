@@ -21,6 +21,11 @@ Table 1: Question and Answer
 |17|What is the range of sizes of nuts and bolts?|The size of the fasteners which are generally used ranges from 3mm to 12mm in diameter and the length of bolt ranges upto 50mm| Constraint| 
 |18|What is the weight of each nut and bolt?|For bolts-0.04-0.07 kg and nuts-approx 0.013 kg| Constraint| 
 |19|Is there any storage mechanism?|Yes| Function|
+## 1.2 Basic Survey and Requirements
+            Table 3: Objectives identified
+|Sl.no |Observations from survey |Basic Requirements|
+|------|-------------------------|------------------|
+|1|
 
 
 
