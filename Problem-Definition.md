@@ -52,6 +52,23 @@ _Step 1: Prepare a list of design objectives_
 
 Design an automatic vending machine which is able to vend nuts and bolts collectively called as fasteners and wish to display number of components dispensed. It should be portable and start functioning on pressing a button or inserting coin/token. It should weigh less and the items should be packed loosely. 
 
+## 1.4 Identify constraints
+
+***
+ __Step 1: Prepare a list of design constraints
+      Table 4: Identified Constraints
+|Sl.no |Constraints|
+|------|-----------|
+|1|Dimension of the machine should be 1.5ftx1.5ftx2ft|
+|2|2 types of each nuts and bolts  it should vend|
+|3|The machine should have 4 compartments|
+|4|The storing capacity should be 25 of each nut and boult|
+|5|The machine should be ready in two months|
+|6|The cost of the machine should not exceed 3,000|
+|7|Machine should be cuboidal shape|
+|8|It should weigh approx. 2kg|
+|9|The size of the fasteners should range from 3mm to 12mm in diameter and the length of bolt should have range upto 50mm |
+|10|The weight of each nut and boult should weigh approx.0.04-0.07 kg and 0.013 kg respectively|
 
 
 
