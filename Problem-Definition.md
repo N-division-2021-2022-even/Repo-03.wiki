@@ -25,7 +25,11 @@ Table 1: Question and Answer
             Table 3: Objectives identified
 |Sl.no |Observations from survey |Basic Requirements|
 |------|-------------------------|------------------|
-|1|
+|1|Size of the vending machine|1.5ftx1.5ftx2ft|
+|2|Compartments in the machine|4|
+|3|Storage capacity |25 of each type|
+|4|Cost| Rs. 3,000||
+|5|weight of the machine| Approx.2kg| 
 
 
 
