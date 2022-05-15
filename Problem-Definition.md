@@ -10,17 +10,20 @@ Table 1: Question and Answer
 |6|How would you like to start its functioning?|On pressing a button or inserting coin/token| Objective|
 |7|How many compartments do you need?|4|Constraint|
 |8|What should be the storage capacity?|25 of each type| Constraint|
-|9|
-|10|
-|11|
-|12|
-|13|
-|14|
-|15|
-|16|
-|17|
-|18|
-|19|
+|9|After how many days do you require the machine?|2 months| Constraint|
+|10|Do you want the paper bills to be processed?|No| Function|
+|11|What should be the weight of the machine?|Less weight| Objective|
+|12|What should be the cost of the machine| Rs. 3,000| Constraint| 
+|13|Do you want the front panel to be transparent?|Yes| Objective|
+|14|What should be the shape of the vending machine?|Cuboid| Constraint| 
+|15|What would you like to display after vending?|No. of components dispensed | Function|
+|16|What would be the weight of the entire setup?|Approx. 2kg| Objective|`
+***
+`
+|17|What is the range of sizes of nuts and bolts?|The size of the fasteners which are generally used ranges from 3mm to 12mm in diameter and the length of bolt ranges upto 50mm| Constraint| 
+|18|What is the weight of each nut and bolt?|For bolts-0.04-0.07 kg and nuts-approx 0.013 kg| Constraint| 
+|19|Is there any storage mechanism?|Yes| Function|
+
 
 
 
