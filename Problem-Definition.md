@@ -1,4 +1,4 @@
-Table 1: Question and Answer
+    Table 1: Question and Answer
 
 |Sl.no| Questions| Answers| Objectives/Function/Constraint|
 |-----|----------|--------|-------------------------------|
@@ -30,6 +30,10 @@ Table 1: Question and Answer
 |3|Storage capacity |25 of each type|
 |4|Cost| Rs. 3,000||
 |5|weight of the machine| Approx.2kg| 
+
+## Identifying clients objectives
+Step 1: Prepare a list of design objectives
+            Table 3: Objectives identified
 
 
 
