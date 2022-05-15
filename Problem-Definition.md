@@ -48,6 +48,9 @@ _Step 1: Prepare a list of design objectives_
 |4|Machine should weigh less|
 |5|Front panel of the machine should be transparent|
 
+## Problem definition version 1.1 :
+
+Design an automatic vending machine which is able to vend nuts and bolts collectively called as fasteners and wish to display number of components dispensed. It should be portable and start functioning on pressing a button or inserting coin/token. It should weigh less and the items should be packed loosely. 
 
 
 
