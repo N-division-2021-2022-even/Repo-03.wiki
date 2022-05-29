@@ -30,6 +30,23 @@
 |4|Sense the choice selected| Inductive sensor| IR Sensor| Proximity sensor||
 |5|Create path from stored to dispensing unit| Railing| Pipe|||
 |6|Move fasteners from stored to dispensing unit| Servo motor| AC induction motor| DC gear motor| Stepper motor|
-|7|Sense quantity of fasteners|  Inductive sensor| I R Sensor| Photoelectric sensor| Micro switch|
+ fasteners from stored to dispensing unit| Servo motor| AC induction motor| DC gear motor| Stepper motor|
+|7|Sense quantity of fasteners|  Inductive sensor||| Micro switch|
 |8|Provide the fasteners|||||
 |9|Alert the user| LCD display| Buzzer| LED lights||
+
+
+** Activity 4: Selection of means for each concept
+
+|Sl.no| Subfunctions| Rotating disc| Funnel | Helical coil| Design 4|
+|-----|-------------|--------------|--------|-------------|---------|
+|1|Store the fasteners| Funnel| Rotating disc |Box ||
+|2|Specify the choices| Labels| Labels | Labels| |
+|3|Accept the choice | Logic| Logic| Logic||
+|4|Sense the choice selected| ||||
+|5|Create path from stored to dispensing unit||Pipe |Railing||
+|6|Move fasteners from stored to dispensing unit| Servo motor| DC gear motor| Stepper motor||
+|7|Sense quantity of fasteners| Inductive sensor| Micro switch| Inductive sensor||
+|8|Provide the fasteners|||||
+|9|Alert the user| LCD display| Buzzer| LED lights||
+
