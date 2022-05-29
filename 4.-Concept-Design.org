@@ -31,7 +31,7 @@
 |5|Create path from stored to dispensing unit| Railing| Pipe|||
 |6|Move fasteners from stored to dispensing unit| Servo motor| AC induction motor| DC gear motor| Stepper motor|
  fasteners from stored to dispensing unit| Servo motor| AC induction motor| DC gear motor| Stepper motor|
-|7|Sense quantity of fasteners|  Inductive sensor||| Micro switch|
+|7|Sense quantity of fasteners|  Inductive sensor| Micro switch|||
 |8|Provide the fasteners|||||
 |9|Alert the user| LCD display| Buzzer| LED lights||
 
