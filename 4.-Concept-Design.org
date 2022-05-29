@@ -1,0 +1,37 @@
+# Activity 1: Functions
+
+    Table 1: List of all identified functions
+| Sl.No| Functions from User Perspective |Functions from designer perspective|
+|-----|---------------------------------|-----------------------------------|
+|1|Select the choice of fastener| Store the fasteners|
+|2|Collect the dispensed fastener| Specify the choices|
+|3||Accept the choice |
+|4||Sense the choice selected| 
+|5||Create path from stored to dispensing unit|
+|6||Move fasteners from stored to dispensing unit|
+|7||Sense quantity of fasteners|
+|8| |Provide the fasteners|
+|9||Alert the user|
+***
+
+
+# Activity 2: Function Tree
+
+![ft new 2](https://user-images.githubusercontent.com/105069976/170867280-29657096-a524-4d07-bb4c-0ca579ac2ad5.png)
+
+***
+
+
+## Activity - 3 : Morphological Chart					
+
+|SL.no| Subfunctions| Means 1 |Means 2 | Means 3| Means 4|
+|-----|-------------|---------|--------|--------|--------|
+|1|Store the fasteners| Funnel| Rotating disc |Box ||
+|2|Specify the choices| Labels| |||
+|3|Accept the choice | Logic||||
+|4|Sense the choice selected| Inductive sensor| IR Sensor| Proximity sensor||
+|5|Create path from stored to dispensing unit| Railing| Pipe|||
+|6|Move fasteners from stored to dispensing unit| Servo motor| AC induction motor| DC gear motor| Stepper motor|
+|7|Sense quantity of fasteners|  Inductive sensor| I R Sensor| Photoelectric sensor| Micro switch|
+|8|Provide the fasteners|||||
+|9|Alert the user| LCD display| Buzzer| LED lights|
