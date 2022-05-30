@@ -51,3 +51,4 @@
 |9|Alert the user| LCD display| Buzzer| LED lights||
 
 
+![ir](https://user-images.githubusercontent.com/105069976/170910036-b6166c9b-2990-4d09-91b3-7bb4ebf200d6.png)
