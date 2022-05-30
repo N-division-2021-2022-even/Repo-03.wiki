@@ -25,6 +25,7 @@
 |SL.no| Subfunctions| Means 1 |Means 2 | Means 3| Means 4|
 |-----|-------------|---------|--------|--------|--------|
 |1|Store the fasteners| Funnel| Rotating disc |Box ||
+||||
 |2|Specify the choices| Labels| |||
 |3|Accept the choice | Logic||||
 |4|Sense the choice selected| Touch sensor| IR Sensor|||
