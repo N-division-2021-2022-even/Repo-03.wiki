@@ -31,8 +31,8 @@
 |4|Sense the choice selected| Touch sensor| IR Sensor|||
 |5|Create path from stored to dispensing unit| Railing| Pipe|||
 |6|Move fasteners from stored to dispensing unit| Servo motor| AC induction motor| DC gear motor| Stepper motor|
-|7|Sense the quantity of fasteners| Inductive sensor| Microswitch|| 
-|8|Provide the fasteners|||||
+|7|Sense the quantity of fasteners| Inductive sensor| Microswitch|| |
+|8|Provide the fasteners| Plastic cup| Vessel| Box||
 |9|Alert the user| LCD display| Buzzer| LED lights||
 
 
