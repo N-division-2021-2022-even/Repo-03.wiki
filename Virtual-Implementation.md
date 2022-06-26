@@ -1,17 +1,42 @@
-`##  6.1 3D MODELING
+## 6.1 3D modeling
+***
 
+### Individual parts
 
+![Box_1](https://user-images.githubusercontent.com/105164076/175817610-9c0c431d-86b0-4af5-abed-939d241b733e.png)
 
+![Box_2](https://user-images.githubusercontent.com/105164076/175817620-11afa94a-ef8f-4e29-8002-8e2b9f443e92.png)
+
+![Container_1](https://user-images.githubusercontent.com/105164076/175817643-863ba5e7-6797-4710-bf50-12bcb6815d65.png)
+
+![Container_2](https://user-images.githubusercontent.com/105164076/175817651-41758fa3-a14d-4c49-98fc-ffd64c6c78ca.png)
+
+![Disc2_1](https://user-images.githubusercontent.com/105164076/175817667-6eab7e8e-166c-4e98-bfb1-c72fdb1c0886.PNG)
+
+![Disc2_2](https://user-images.githubusercontent.com/105164076/175817694-f62126a2-fd99-4306-bf0d-fc4716c6de70.PNG)
+
+![passage_2](https://user-images.githubusercontent.com/105164076/175817679-ab55fc1f-604e-4944-b830-c830117e5e07.png)
+
+![passage_1](https://user-images.githubusercontent.com/105164076/175817706-93cad5c3-aefb-4705-b93a-03a6e610c7e5.png)
 
 
 ## 6.2CIRCUIT DIAGRAM 
 
+***
+
+
 ![circuit io](https://user-images.githubusercontent.com/105164076/175804310-163dc0ab-a7ac-4175-b020-8853ccf04e87.png)
 
 ##  6.3 FLOW CHART 
+
+***
+
 ![flow chart](https://user-images.githubusercontent.com/105164076/175804388-6d5368d8-6d29-4c55-8d14-de0664fa794e.png)
 
 ##  BILLS OF MATERIALS (BOM)
+
+***
+
 ![bill of materials](https://user-images.githubusercontent.com/105164076/175804540-c449b117-d189-473d-841b-5f6fc2e286cc.png)
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
