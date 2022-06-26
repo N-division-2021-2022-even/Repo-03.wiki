@@ -3,10 +3,13 @@
 
 ### Individual parts
 
+## 1) Box
+
 ![Box_1](https://user-images.githubusercontent.com/105164076/175817610-9c0c431d-86b0-4af5-abed-939d241b733e.png)
 
 ![Box_2](https://user-images.githubusercontent.com/105164076/175817620-11afa94a-ef8f-4e29-8002-8e2b9f443e92.png)
 
+## 2) Container 
 ![Container_1](https://user-images.githubusercontent.com/105164076/175817643-863ba5e7-6797-4710-bf50-12bcb6815d65.png)
 
 ![Container_2](https://user-images.githubusercontent.com/105164076/175817651-41758fa3-a14d-4c49-98fc-ffd64c6c78ca.png)
