@@ -14,10 +14,12 @@
 
 ![Container_2](https://user-images.githubusercontent.com/105164076/175817651-41758fa3-a14d-4c49-98fc-ffd64c6c78ca.png)
 
+## 3) Rotating disc
 ![Disc2_1](https://user-images.githubusercontent.com/105164076/175817667-6eab7e8e-166c-4e98-bfb1-c72fdb1c0886.PNG)
 
 ![Disc2_2](https://user-images.githubusercontent.com/105164076/175817694-f62126a2-fd99-4306-bf0d-fc4716c6de70.PNG)
 
+## 4) Passage for moving fasteners
 ![passage_2](https://user-images.githubusercontent.com/105164076/175817679-ab55fc1f-604e-4944-b830-c830117e5e07.png)
 
 ![passage_1](https://user-images.githubusercontent.com/105164076/175817706-93cad5c3-aefb-4705-b93a-03a6e610c7e5.png)
