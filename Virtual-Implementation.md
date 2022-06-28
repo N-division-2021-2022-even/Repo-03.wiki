@@ -54,8 +54,8 @@
 |9|Washer|5x4|2|Nylon|
 |10|Striker|l=7 r=5|1|Steel|
 |11|L Clamps|30x30|10|Steel|
-|12|Nuts and bolts|5|20 each|---|
-|13|Nuts and bolts|4 and 10|25 each|---|
+|12|Nuts and bolts(for clamps)|5|20 each|---|
+|13|Nuts and bolts(for dispensing)|4 and 10|25 each|---|
 |14|Capacitive touch sensor|---|2|---|
 |15|Red LED|5|1|---|
 |16|Servo motor|---|2|---|
