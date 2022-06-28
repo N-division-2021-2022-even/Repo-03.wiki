@@ -75,8 +75,8 @@
 
 ### DC MOTOR
 
-Material used = Nylon
-Density of Nylon=1.14 g/cm³
+Material used = Steel
+Density of Steel =7.84 g/cm3
 Mass of the load=25*.81(mass of each bolt)
                 =20.25g
 d=m/v
@@ -86,13 +86,14 @@ v=π*5*5*7≈549.7787mm^3
 v=5.49cm^3
 
 Mass=d*v
-    =1.14*5.49 g
-    =6.25g
+    =7.84*5.49 g
+    =43.04g
 
-Total mass=20.25 + 6.25
-          =26.5g
-Coefficient of friction =
+Total mass=20.25 + 43.04
+          =63.29
+Coefficient of friction =0.15
 F=m*Coefficient of friction
+F=63.29*0.15=9.49g
 Radius = 
 Torque=F*r(g-cm)*1.5(Factor of safety)
 Torque=
