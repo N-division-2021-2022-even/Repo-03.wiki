@@ -71,4 +71,29 @@
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
 
+***
 
+### DC MOTOR
+
+Material used = Nylon
+Density of Nylon=1.14 g/cm³
+Mass of the load=25*.81(mass of each bolt)
+                =20.25g
+d=m/v
+
+v=π*r^2*h
+v=π*5*5*7≈549.7787mm^3
+v=5.49cm^3
+
+Mass=d*v
+    =1.14*5.49 g
+    =6.25g
+
+Total mass=20.25 + 6.25
+          =26.5g
+Coefficient of friction =
+F=m*Coefficient of friction
+Radius = 
+Torque=F*r(g-cm)*1.5(Factor of safety)
+Torque=
+==> rpm motor is required
