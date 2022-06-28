@@ -44,29 +44,30 @@
 |Sl.NO| Parts| Dimension (in mm)|Quantity |Material |
 |-----|------|-----------|---------|---------|
 |1|Funnel| h=100 d=10 |2|Polyethylene plastic|
-|2|Support for funnel and base| 400*200*5|2|Foam board|
-|3|Side cover|200*200*5|2|Foam board|
-|4|Back support|150*50*5|2|Foam board|
-|5|Front panel|200*400*5|1|Foam board|
-|6|Dispensing container | 70*50|1|Plastic|
-|7|Dispensing pipe|190*20*10|1|Aluminium|
+|2|Support for funnel and base| 400x200x5|2|Foam board|
+|3|Side cover|200x200x5|2|Foam board|
+|4|Back support|150x50x5|2|Foam board|
+|5|Front panel|200x400x5|1|Foam board|
+|6|Dispensing container | 70x50|1|Plastic|
+|7|Dispensing pipe|190x20x10|1|Aluminium|
 |8|Disc|R=25|2|acrylic sheet|
-|9|Washer|5*4|2|Nylon|
+|9|Washer|5x4|2|Nylon|
 |10|Striker|l=7 r=5|1|Steel|
-|11|L Clamps|30*30|10|Steel|
+|11|L Clamps|30x30|10|Steel|
 |12|Nuts and bolts|5|20 each|---|
 |13|Nuts and bolts|4 and 10|25 each|---|
 |14|Capacitive touch sensor|---|2|---|
-|15|Red LED|---|1|---|
+|15|Red LED|5|1|---|
 |16|Servo motor|---|2|---|
 |17|DC Motor|---|1|---|
 |18|Swirch buttons|---|2|---|
-|19|Labels|30*10|2|Paper|
+|19|Labels|30x10|2|Paper|
 |20|Arduino mega 2560|---|1|---|
-|21|Resistors|---|3|---|
+|21|Resistors(10 k)|---|4|---|
 |22|Single stranded wires|---|3 bundle|
 |23|Connecters|---|10 to 15|---|
-
+|24|Diode Rectifier(1a 50v)|---|1|---|
+|25|N-Channel MOSFET 60V 30A |---|1|---|
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
 
