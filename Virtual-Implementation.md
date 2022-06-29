@@ -85,35 +85,37 @@ Material used = Steel
 * v=π*5*5*7≈549.7787mm^3
 * v=5.49cm^3
 
-Mass=d*v
-    =7.84*5.49 g
-    =43.04g
+* Mass=d*v
+*   =7.84*5.49 g
+*    =43.04g
 
-Total mass=20.25 + 43.04
+* Total mass=20.25 + 43.04
           =63.29
-Coefficient of friction =0.15
-F=m*Coefficient of friction
-F=63.29*0.15=9.49g
-Radius = 1cm
-Torque=F*r(g-cm)*1.5(Factor of safety)
-Torque=9.46*1*1.5=14.23g-cm
-torque = 0.014 kg-cm
-==> rpm motor is required
+* Coefficient of friction =0.15
+*  F=m*Coefficient of friction
+* F=63.29*0.15=9.49g
+* Radius = 1cm
+* Torque=F*r(g-cm)*1.5(Factor of safety)
+* Torque=9.46*1*1.5=142.3g-cm
+*torque = 0.14 kg-cm
+==> 1000 rpm motor is required
 
 ### For servo motor
-Material used =acrylic sheet
-density of acrylic sheet = 1.185 g/cm3.
-mass of servo motor =36 g
-d=m/v
-m=d*v
-v=4/3*pi*r^3
-v=4/3*3.14*25*25
-v=65449.846949787 mm^3
-v=6.54 cm^3
-m=1.185*6.54=7.74 g
+>  Material used =acrylic sheet
+> density of acrylic sheet = 1.185 g/cm3.
+> mass of servo motor =36 g
+> d=m/v
+> m=d*v
+> v=4/3*pi*r^3
+> v=4/3*3.14*25*25
+> v=65449.846949787 mm^3
+> v=6.54 cm^3
+> m=1.185*6.54=7.74 g
+> Total mass = 7.74+36=113.74 g
+> F=m*coefficient of friction 
+> f=113.74*.35=90.34 g
 
-F=m*coefficient of friction 
-f=7.74*.35=2.71 g
-
-Torque=F*r*1.5(factor of safety)
-T=2.71*.25*1.5=1.01 g-cm
+> Torque=F*r*1.5(factor of safety)
+> T=90.34*2.5*1.5=338.77 g-cm
+> T=0.38 kg-cm
+==> 200 rpm motor is required
