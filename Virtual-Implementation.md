@@ -94,7 +94,26 @@ Total mass=20.25 + 43.04
 Coefficient of friction =0.15
 F=m*Coefficient of friction
 F=63.29*0.15=9.49g
-Radius = 
+Radius = 1cm
 Torque=F*r(g-cm)*1.5(Factor of safety)
-Torque=
+Torque=9.46*1*1.5=14.23g-cm
+torque = 0.014 kg-cm
 ==> rpm motor is required
+
+### For servo motor
+Material used =acrylic sheet
+density of acrylic sheet = 1.185 g/cm3.
+mass of servo motor =36 g
+d=m/v
+m=d*v
+v=4/3*pi*r^3
+v=4/3*3.14*25*25
+v=65449.846949787 mm^3
+v=6.54 cm^3
+m=1.185*6.54=7.74 g
+
+F=m*coefficient of friction 
+f=7.74*.35=2.71 g
+
+Torque=F*r*1.5(factor of safety)
+T=2.71*.25*1.5=1.01 g-cm
