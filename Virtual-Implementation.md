@@ -76,14 +76,14 @@
 ### DC MOTOR
 
 Material used = Steel
-Density of Steel =7.84 g/cm3
-Mass of the load=25*.81(mass of each bolt)
-                =20.25g
-d=m/v
+* Density of Steel =7.84 g/cm3
+* Mass of the load=25*.81(mass of each bolt)
+                  =20.25g
+* d=m/v
 
-v=π*r^2*h
-v=π*5*5*7≈549.7787mm^3
-v=5.49cm^3
+* v=π*r^2*h
+* v=π*5*5*7≈549.7787mm^3
+* v=5.49cm^3
 
 Mass=d*v
     =7.84*5.49 g
