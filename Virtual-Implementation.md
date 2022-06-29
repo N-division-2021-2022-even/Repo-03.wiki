@@ -38,19 +38,20 @@
 ![image](https://user-images.githubusercontent.com/105156833/176352288-bf33f52e-c163-4818-a707-6183d5d3fac3.png)
 
 
-##  BILLS OF MATERIALS (BOM)
+##  BILL OF MATERIALS (BOM)
 
 ***
 |Sl.NO| Parts| Dimension (in mm)|Quantity |Material |
 |-----|------|-----------|---------|---------|
-|1|Funnel| h=100 d=10 |2|Polyethylene plastic|
+|1|Funnel| 1)h=100 d=10 2)h=100 d=20 |2|Polyethylene plastic|
 |2|Support for funnel and base| 400x200x5|2|Foam board|
 |3|Side cover|200x200x5|2|Foam board|
 |4|Back support|150x50x5|2|Foam board|
 |5|Front panel|200x400x5|1|Foam board|
 |6|Dispensing container | 70x50|1|Plastic|
 |7|Dispensing pipe|190x20x10|1|Aluminium|
-|8|Disc|R=25|2|acrylic sheet|
+|8|Disc| 1) Hole diameter=10 Disc diameter=25|2|acrylic sheet|
+| |    | 2) Hole diameter=20 Disc diameter=50|||
 |9|Washer|5x4|2|Nylon|
 |10|Striker|l=7 r=5|1|Steel|
 |11|L Clamps|30x30|10|Steel|
