@@ -91,9 +91,9 @@
 ### DC MOTOR
 
 Material used = Steel
-* Density of Steel =7.84 g/cm3
-* Mass of the load=25*.81(mass of each bolt)
-                  =20.25g
+* Density of Steel =7.85 g/cm3
+* Mass of the load=25*.81(mass of each bolt) +50
+                  =70.25g
 * d=m/v
 
 * v=π*r^2*h
@@ -102,17 +102,17 @@ Material used = Steel
 
 * Mass=dxv
 *   =7.84*5.49 g
-*    =43.04g
+*    =43.09g
 
-* Total mass=20.25 + 43.04
-          =63.29
-* Coefficient of friction =0.15
+* Total mass=70.25 + 43.09
+          =133.24 g
+* Coefficient of friction =0.3
 *  F=m*Coefficient of friction
-* F=63.29*0.15=9.49g
-* Radius = 1cm
+* F=133.34 x 0.3=34 g
+* Radius = 5 cm
 * Torque=F*r(g-cm)*1.5(Factor of safety)
-* Torque=9.46*1*1.5=142.3g-cm
-*torque = 0.14 kg-cm
+* Torque=34 x 5 x 1.5 g-cm
+*torque = 0.255 kg-cm
 ==> 1000 rpm motor is required
 
 ### For servo motor
