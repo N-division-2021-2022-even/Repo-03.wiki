@@ -156,7 +156,7 @@ Material used = Steel
 * Servo motors=2
 * Total current = 17.5 + 2x0.27=18.04A
 * Current required after after factor of safety 1.2 = 1.2x18.04=21.64A 
- The adapter chosen should be of the rating 12 v and 21.64 A
+* The adapter chosen should be of the rating 12 v and 21.64 A
 
 
 
