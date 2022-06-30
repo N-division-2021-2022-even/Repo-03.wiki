@@ -53,7 +53,7 @@
 |8|Disc| 1) Hole diameter=10 Disc diameter=25|2|acrylic sheet|
 | |    | 2) Hole diameter=20 Disc diameter=50|||
 |9|Washer|5x4|2|Nylon|
-|10|Striker|l=100 b=1 h=2|1|Steel|
+|10|Striker|l=70|1|Steel|
 |11|L Clamps|30x30|10|Steel|
 |12|Nuts and bolts(for clamps)|5|20 each|---|
 |13|Nuts and bolts(for dispensing)|4 and 10|25 each|---|
@@ -83,10 +83,10 @@ Material used = Steel
 * d=m/v
 
 * v=π*r^2*h
-* v=π*5*5*7≈549.7787mm^3
+* v=πx5x5x7≈5497.787mm^3
 * v=5.49cm^3
 
-* Mass=d*v
+* Mass=dxv
 *   =7.84*5.49 g
 *    =43.04g
 
