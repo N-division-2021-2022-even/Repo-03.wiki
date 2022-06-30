@@ -119,14 +119,12 @@ Material used = Steel
 ### For servo motor
 *  Material used =acrylic sheet
 * density of acrylic sheet = 1.185 g/cm3.
-* mass of servo motor =36 g
 * d=m/v
 * m=d*v
-* v=4/3*pi*r^3
-* v=4/3*3.14*25*25
-* v=65449.846949787 mm^3
-* v=6.54 cm^3
-* m=1.185*6.54=7.74 g
+* v=(4/3xpixr^3)/2
+* v=2/3x3.14x2.5^3
+* v=32.7 cm^3
+* m=1.185*32.7=38.74 g
 * Total mass = 7.74+36=113.74 g
 * F=m*coefficient of friction 
 * f=113.74*.35=90.34 G
@@ -142,8 +140,6 @@ Material used = Steel
 * Total current = 17.5 + 2*18.7=54.9A
 * Current required after after factor of safety 1.2 = 1.2*54.9=65.88A 
  The adapter chosen should be of the rating 12 v and 65.88A
-
-
 
 
 
