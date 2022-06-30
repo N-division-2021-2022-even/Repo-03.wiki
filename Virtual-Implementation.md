@@ -47,7 +47,8 @@
 ##  6.3 FLOW CHART 
 
 ***
-![image](https://user-images.githubusercontent.com/105156833/176352288-bf33f52e-c163-4818-a707-6183d5d3fac3.png)
+![flowchart](https://user-images.githubusercontent.com/105069976/176649289-eb4f6640-eacb-4e70-ac07-51d987122aac.png)
+
 
 
 ##  BILL OF MATERIALS (BOM)
