@@ -141,11 +141,11 @@ Material used = Steel
 * v=(4/3xpixr^3)/2
 * v=2/3x3.14x1.25^3
 * v=4.09cm^3
-* m=1.185*4.09=4.78 g
+* m=1.185*4.09=4.84 g
 * F=m*coefficient of friction 
-* f=4.78x0.35=1.673 g
+* f=4.84x0.35=1.69 g
 * Torque=F*r*1.5(factor of safety)
-* T=1.673x1.96x1.5=4.91g-cm
+* T=1.69x1.96x1.5=4.98g-cm
 * T=0.004 kg-cm
 * servo motor is Tower pro SG-90
 
