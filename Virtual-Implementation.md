@@ -30,6 +30,11 @@
 
 ![Hook_2](https://user-images.githubusercontent.com/105069976/176621977-07e86a55-df96-45ed-a2ad-267de0f514c0.png)
 
+# 6) Striker
+
+![Striker_1](https://user-images.githubusercontent.com/105069976/176622337-ce63bc84-2412-417f-b124-07eddc8b933b.png)
+![Striker_2](https://user-images.githubusercontent.com/105069976/176622382-6998b5e9-7ff6-44e3-9fa0-ee3bc7947d37.png)
+
 
 
 ## 6.2CIRCUIT DIAGRAM 
