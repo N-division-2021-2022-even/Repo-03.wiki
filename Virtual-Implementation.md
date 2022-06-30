@@ -24,6 +24,13 @@
 
 ![passage_1](https://user-images.githubusercontent.com/105164076/175817706-93cad5c3-aefb-4705-b93a-03a6e610c7e5.png)
 
+# 5) Hook
+
+![Hook_1](https://user-images.githubusercontent.com/105069976/176622052-65adfd61-c096-4d2f-a3a5-222633fde181.png)
+
+![Hook_2](https://user-images.githubusercontent.com/105069976/176621977-07e86a55-df96-45ed-a2ad-267de0f514c0.png)
+
+
 
 ## 6.2CIRCUIT DIAGRAM 
 
