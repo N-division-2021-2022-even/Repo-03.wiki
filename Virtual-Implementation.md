@@ -109,7 +109,7 @@ Material used = Steel
           =113.34g
 * Coefficient of friction =0.3
 *  F=m*Coefficient of friction
-* F=133.34 x 0.3=34 g
+* F=113.34 x 0.3=34.002 g
 * Radius = 5 cm
 * Torque=F*r(g-cm)*1.5(Factor of safety)
 * Torque=34 x 5 x 1.5 g-cm
