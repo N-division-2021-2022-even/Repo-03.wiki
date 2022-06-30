@@ -125,13 +125,13 @@ Material used = Steel
 * v=2/3x3.14x2.5^3
 * v=32.7 cm^3
 * m=1.185*32.7=38.74 g
-* Total mass = 7.74+36=113.74 g
 * F=m*coefficient of friction 
-* f=113.74*.35=90.34 G
-*  Torque=F*r*1.5(factor of safety)
-* T=90.34*2.5*1.5=338.77 g-cm
-* T=0.38 kg-cm
-==> 200 rpm motor is required
+* f=38.74x0.35=13.55 g
+* Torque=F*r*1.5(factor of safety)
+* T=13.55x3.9x1.5=79.26 g-cm
+* T=0.0.7 kg-cm
+==>servo motor is Tower pro SG-90
+
 
 ### Battery Sizing
 * Current required  dc motor  = 17.5A
