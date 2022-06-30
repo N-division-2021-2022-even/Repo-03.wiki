@@ -69,6 +69,8 @@
 |23|Connecters|---|10 to 15|---|
 |24|Diode Rectifier(1A 50v)|---|1|---|
 |25|N-Channel MOSFET 60V 30A |---|1|---|
+|26|Hook |---|1|iron|
+
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
 
