@@ -116,7 +116,7 @@ Material used = Steel
 *torque = 0.255 kg-cm
 ==> 1000 rpm motor is required
 
-### For servo motor
+### For servo motor 1
 *  Material used =acrylic sheet
 * density of acrylic sheet = 1.185 g/cm3.
 * d=m/v
@@ -130,7 +130,24 @@ Material used = Steel
 * Torque=F*r*1.5(factor of safety)
 * T=13.55x3.9x1.5=79.26 g-cm
 * T=0.0.7 kg-cm
-==>servo motor is Tower pro SG-90
+* servo motor is Tower pro SG-90
+
+
+### For servo motor 2
+*  Material used =acrylic sheet
+* density of acrylic sheet = 1.185 g/cm3.
+* d=m/v
+* m=d*v
+* v=(4/3xpixr^3)/2
+* v=2/3x3.14x1.25^3
+* v=4.09cm^3
+* m=1.185*4.09=4.78 g
+* F=m*coefficient of friction 
+* f=4.78x0.35=1.673 g
+* Torque=F*r*1.5(factor of safety)
+* T=1.673x1.96x1.5=4.91g-cm
+* T=0.004 kg-cm
+* servo motor is Tower pro SG-90
 
 
 ### Battery Sizing
