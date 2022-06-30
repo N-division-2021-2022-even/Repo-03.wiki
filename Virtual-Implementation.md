@@ -53,7 +53,7 @@
 |8|Disc| 1) Hole diameter=10 Disc diameter=25|2|acrylic sheet|
 | |    | 2) Hole diameter=20 Disc diameter=50|||
 |9|Washer|5x4|2|Nylon|
-|10|Striker|l=70|1|Steel|
+|10|Striker|h=70 r=5|1|Steel|
 |11|L Clamps|30x30|10|Steel|
 |12|Nuts and bolts(for clamps)|5|20 each|---|
 |13|Nuts and bolts(for dispensing)|4 and 10|25 each|---|
