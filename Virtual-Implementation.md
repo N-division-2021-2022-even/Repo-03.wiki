@@ -113,8 +113,8 @@ Material used = Steel
 * Radius = 5 cm
 * Torque=F*r(g-cm)*1.5(Factor of safety)
 * Torque=34 x 5 x 1.5 g-cm
-*torque = 0.255 kg-cm
-==> 1000 rpm motor is required
+* Torque = 0.255 kg-cm
+*  1000 rpm motor is required
 
 ### For servo motor 1
 *  Material used =acrylic sheet
