@@ -106,7 +106,7 @@ Material used = Steel
 *    =43.09g
 
 * Total mass=70.25 + 43.09
-          =133.24 g
+          =113.34g
 * Coefficient of friction =0.3
 *  F=m*Coefficient of friction
 * F=133.34 x 0.3=34 g
