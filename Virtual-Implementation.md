@@ -48,12 +48,12 @@
 |3|Side cover|200x200x5|2|Foam board|
 |4|Back support|150x50x5|2|Foam board|
 |5|Front panel|200x400x5|1|Foam board|
-|6|Dispensing container | 70x50|1|Plastic|
+|6|Container | 70x50|1|Plastic|
 |7|Dispensing pipe|190x20x10|1|Aluminium|
 |8|Disc| 1) Hole diameter=10 Disc diameter=25|2|acrylic sheet|
 | |    | 2) Hole diameter=20 Disc diameter=50|||
 |9|Washer|5x4|2|Nylon|
-|10|Striker|l=7 r=5|1|Steel|
+|10|Striker|l=100 b=1 h=2|1|Steel|
 |11|L Clamps|30x30|10|Steel|
 |12|Nuts and bolts(for clamps)|5|20 each|---|
 |13|Nuts and bolts(for dispensing)|4 and 10|25 each|---|
@@ -61,13 +61,13 @@
 |15|Red LED|5|1|---|
 |16|Servo motor|---|2|---|
 |17|DC Motor|---|1|---|
-|18|Swirch buttons|---|2|---|
+|18|Switch buttons|---|2|---|
 |19|Labels|30x10|2|Paper|
-|20|Arduino mega 2560|---|1|---|
+|20|Arduino Mega 2560|---|1|---|
 |21|Resistors(10 k)|---|4|---|
-|22|Single stranded wires|---|3 bundle|
+|22|Single strand wires|---|3 bundle|
 |23|Connecters|---|10 to 15|---|
-|24|Diode Rectifier(1a 50v)|---|1|---|
+|24|Diode Rectifier(1A 50v)|---|1|---|
 |25|N-Channel MOSFET 60V 30A |---|1|---|
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
