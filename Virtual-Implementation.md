@@ -71,18 +71,17 @@
 |12|Nuts and bolts(for clamps)|5|20 each|---|
 |13|Nuts and bolts(for dispensing)|4 and 10|25 each|---|
 |14|Capacitive touch sensor|---|2|---|
-|15|Red LED|5|1|---|
-|16|Servo motor|---|2|---|
-|17|DC Motor|---|1|---|
-|18|Switch buttons|---|2|---|
-|19|Labels|30x10|2|Paper|
-|20|Arduino Mega 2560|---|1|---|
-|21|Resistors(10 k)|---|4|---|
-|22|Single strand wires|---|3 bundle|
-|23|Connecters|---|10 to 15|---|
-|24|Diode Rectifier(1A 50v)|---|1|---|
-|25|N-Channel MOSFET 60V 30A |---|1|---|
-|26|Hook |---|1|iron|
+|15|Servo motor|---|2|---|
+|16|DC Motor|---|1|---|
+|17|Switch buttons|---|2|---|
+|18|Labels|30x10|2|Paper|
+|19|Arduino Mega 2560|---|1|---|
+|20|Resistors(10 k)|---|4|---|
+|21|Single strand wires|---|3 bundle|
+|22|Connecters|---|10 to 15|---|
+|23|Diode Rectifier(1A 50v)|---|1|---|
+|24|N-Channel MOSFET 60V 30A |---|1|---|
+|25|Hook |---|1|iron|
 
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
@@ -157,20 +156,6 @@ Material used = Steel
 * Total current = 17.5 + 2x0.27=18.04A
 * Current required after after factor of safety 1.2 = 1.2x18.04=21.64A 
 * The adapter chosen should be of the rating 12 v and 21.64 A
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
