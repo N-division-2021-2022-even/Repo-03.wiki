@@ -3,6 +3,12 @@
 
 ## Individual parts
 
+# 1) Funnel
+![funnel 1](https://user-images.githubusercontent.com/105069976/182790874-af95d2c7-e49f-44e0-9326-c0b9d7a6e599.png)
+
+![funnel 2](https://user-images.githubusercontent.com/105069976/182790924-786a83fa-61ef-4c1c-baa4-15ba73755098.png)
+
+
 # 1) Box
 
 ![Box_1](https://user-images.githubusercontent.com/105164076/175817610-9c0c431d-86b0-4af5-abed-939d241b733e.png)
@@ -37,7 +43,7 @@
 
 
 
-## 6.2CIRCUIT DIAGRAM 
+## 6.2 CIRCUIT DIAGRAM 
 
 ***
 
