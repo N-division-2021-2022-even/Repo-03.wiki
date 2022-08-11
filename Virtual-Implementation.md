@@ -50,7 +50,8 @@
 ##  6.3 FLOW CHART 
 
 ***
-![flowchart](https://user-images.githubusercontent.com/105069976/176649289-eb4f6640-eacb-4e70-ac07-51d987122aac.png)
+![Flow chart](https://user-images.githubusercontent.com/105069976/184083240-1419bb63-b213-423d-92f6-d28746096bdc.png)
+
 
 
 
