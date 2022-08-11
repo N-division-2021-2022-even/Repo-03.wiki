@@ -72,18 +72,17 @@
 |11|L Clamps|30x30|10|Steel|
 |12|Nuts and bolts(for clamps)|5|20 each|---|
 |13|Nuts and bolts(for dispensing)|4 and 10|25 each|---|
-|14|Capacitive touch sensor|---|2|---|
-|15|Servo motor|---|2|---|
-|16|DC Motor|---|1|---|
-|17|Switch buttons|---|2|---|
-|18|Labels|30x10|2|Paper|
-|19|Arduino Mega 2560|---|1|---|
-|20|Resistors(10 k)|---|4|---|
-|21|Single strand wires|---|3 bundle|
-|22|Connecters|---|10 to 15|---|
-|23|Diode Rectifier(1A 50v)|---|1|---|
-|24|N-Channel MOSFET 60V 30A |---|1|---|
-|25|Hook |---|1|iron|
+|14|DC Motor-1|30 rpm|2|----|
+|15|DC Motor-2|60 rpm|2|----|
+|16|Switch buttons|---|2|---|
+|17|Labels|30x10|2|Paper|
+|18|Arduino Mega 2560|---|1|---|
+|19|Resistors(10 k)|---|2|---|
+|20|Single strand wires|---|3 bundle|
+|21|L298N Motor Driver|---|2|---|
+
+
+
 
 
 ## 6.5 MOTOR AND BATTERY SIZING OF THE SYSTEM
