@@ -1,38 +1,38 @@
-### 6.1 3D modeling
+# 6.1 3D modeling
 ***
 
 ## Individual parts
 
-# 1) Funnel(Bolts)
+## 1) Funnel(Bolts)
 ![funnel 1](https://user-images.githubusercontent.com/105069976/182790874-af95d2c7-e49f-44e0-9326-c0b9d7a6e599.png)
 
 ![funnel 2](https://user-images.githubusercontent.com/105069976/182790924-786a83fa-61ef-4c1c-baa4-15ba73755098.png)
 
 
-# 2) Funnel(Nuts)
+## 2) Funnel(Nuts)
 
 ![f1](https://user-images.githubusercontent.com/105069976/184078340-c4c85fea-6e27-431b-8eed-ef5a2e0f0bdf.png)
 
 ![f2](https://user-images.githubusercontent.com/105069976/184078423-14943779-d632-4925-b56b-d4cec4c16c44.png)
 
-# 3) Outer casing
+## 3) Outer casing
 
 ![Box_1](https://user-images.githubusercontent.com/105164076/175817610-9c0c431d-86b0-4af5-abed-939d241b733e.png)
 
 ![Box_2](https://user-images.githubusercontent.com/105164076/175817620-11afa94a-ef8f-4e29-8002-8e2b9f443e92.png)
 
-# 3) Container 
+## 3) Container 
 ![Container_1](https://user-images.githubusercontent.com/105164076/175817643-863ba5e7-6797-4710-bf50-12bcb6815d65.png)
 
 ![Container_2](https://user-images.githubusercontent.com/105164076/175817651-41758fa3-a14d-4c49-98fc-ffd64c6c78ca.png)
 
-# 4) Rotating disc
+## 4) Rotating disc
 ![Disc2_1](https://user-images.githubusercontent.com/105164076/175817667-6eab7e8e-166c-4e98-bfb1-c72fdb1c0886.PNG)
 
 ![Disc2_2](https://user-images.githubusercontent.com/105164076/175817694-f62126a2-fd99-4306-bf0d-fc4716c6de70.PNG)
 
 
-# 5) Striker
+## 5) Striker
 
 ![Striker_1](https://user-images.githubusercontent.com/105069976/176622337-ce63bc84-2412-417f-b124-07eddc8b933b.png)
 ![Striker_2](https://user-images.githubusercontent.com/105069976/176622382-6998b5e9-7ff6-44e3-9fa0-ee3bc7947d37.png)
