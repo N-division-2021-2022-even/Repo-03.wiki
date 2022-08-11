@@ -44,7 +44,8 @@
 ***
 
 
-![circuit io](https://user-images.githubusercontent.com/105164076/175804310-163dc0ab-a7ac-4175-b020-8853ccf04e87.png)
+![Circuit_diag](https://user-images.githubusercontent.com/105069976/184081327-41876af0-d063-45bf-97ff-b6e47c9d8274.png)
+
 
 ##  6.3 FLOW CHART 
 
